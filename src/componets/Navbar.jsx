@@ -12,7 +12,7 @@ const Navbar = () => {
 
   return (
     <div>
-      <header className= {` flex justify-between items-center py-10 px-6 md:w-screen fixed top-0 left-0 right-0 z-50`}>
+      <header className= {` flex justify-between items-center text-white py-10 px-6 md:w-screen fixed top-0 left-0 right-0 z-50`}>
         {/* logo */}
         <img src={logo} alt="" />
         <ul className=" flex gap-12 font-bold  ">

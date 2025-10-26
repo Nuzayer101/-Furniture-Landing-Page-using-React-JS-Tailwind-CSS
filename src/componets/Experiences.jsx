@@ -3,7 +3,7 @@ import img from "../assets/experiences.png"
 import arrow from "../assets/arrow.png"
 const Experiences = () => {
   return (
-    <div className=' flex  flex-col md:flex-row p-40 gap-14'>
+    <div className=' flex  flex-col md:flex-row p-5 md:p-30 gap-14'>
         <div className=' w-full  md:w-1/2 '>
             <img src={img} alt="" />
         </div>
