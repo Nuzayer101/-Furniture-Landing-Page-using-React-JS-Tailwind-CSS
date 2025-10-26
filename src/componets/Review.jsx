@@ -46,8 +46,8 @@ const Review = () => {
               key={index}
               style={{ backgroundImage: `url(${review.coverImg}) ` }}
             >
-              <div className=" h-[70vh] flex justify-center items-center relative">
-                <div className=" w-[250px]  bg-[#FFFFFF] rounded-sm">
+              <div className=" h-[70vh] p-5 flex justify-center items-center relative">
+                <div className=" w-[250px]  bg-[#FFFFFF] p-3.5 rounded-sm">
                   <img className=" mx-auto mb-6" src={review.image} alt="" />
                   <div>
                     <h1 className=" text-center text-2xl mb-2.5 font-semibold">{review.name}</h1>
