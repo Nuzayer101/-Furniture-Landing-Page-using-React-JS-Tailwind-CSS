@@ -8,7 +8,7 @@ import { Pagination } from "swiper/modules";
 import { reviews } from "../utils/Review";
 const Review = () => {
   return (
-    <div className=" pb-6">
+    <div className=" pb-32">
 
       <div>
         <h1 className=" text-sm font-bold text-center text-[#E58411] mb-6 capitalize ">Our Client Reviews</h1>
